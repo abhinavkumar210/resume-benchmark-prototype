@@ -1,0 +1,50 @@
+Jordan Lee
+Seattle, WA
+jordan.lee@example.com
+GitHub: github.com/jordanlee-demo
+LinkedIn: linkedin.com/in/jordan-lee-demo
+
+SUMMARY
+Machine learning engineer with hands-on experience building Python and PyTorch systems for NLP, deep learning, and computer vision workloads. Strong track record of shipping data pipelines, improving offline and production metrics, and translating model outputs into product decisions with measurable business impact.
+
+EDUCATION
+University of Washington, Seattle, WA
+M.S. in Data Science, Jun 2025
+
+Oregon State University, Corvallis, OR
+B.S. in Computer Science, Jun 2023
+
+TECHNICAL SKILLS
+Programming: Python, SQL, TypeScript, Bash
+Machine Learning: PyTorch, TensorFlow, scikit-learn, NLP, CNNs, Transformers, deep learning
+Data: Pandas, NumPy, data pipelines, feature engineering, experiment analysis
+Tools: Docker, Git, Linux, FastAPI, AWS
+
+PROJECTS
+Search Relevance Evaluation Toolkit
+- Built Python data pipelines that processed 18M training examples, scored 1200 search results per release, and reduced manual review time by 35%.
+- Fine-tuned a PyTorch ranking model and improved offline NDCG by 11%, precision at 10 by 8%, and experiment turnaround from 3 days to 6 hours.
+- Designed a deterministic benchmark report that surfaced missing terms, low-signal bullets, and prioritized fixes for each job-targeted evaluation run.
+
+Multimodal Inspection Prototype
+- Developed a computer vision and deep learning prototype that classified product defects across 42K labeled images and improved validation precision by 14%.
+- Implemented Docker inference jobs, Python data pipelines, and TensorFlow evaluation scripts that cut batch scoring time by 46%.
+- Deployed experiment dashboards that helped product and operations teams identify failure modes and prioritize the highest-impact model fixes.
+
+EXPERIENCE
+Northshore Analytics, Seattle, WA
+Machine Learning Engineer Intern, Jun 2024 - Sep 2024
+- Built Python data pipelines that processed 2.4M event records per week for model training, SQL reporting, and downstream analytics consumers.
+- Trained PyTorch NLP classifiers for support-ticket routing and improved macro F1 from 0.71 to 0.82 while reducing manual triage volume by 28%.
+- Shipped Docker-based model evaluation jobs and experiment dashboards that cut weekly benchmarking time from 5 hours to under 2 hours.
+
+Cascade Vision Lab, Seattle, WA
+Research Assistant, Sep 2023 - May 2024
+- Developed deep learning experiments for image segmentation using TensorFlow and raised IoU by 9% on a labeled benchmark used in weekly research reviews.
+- Automated experiment tracking, SQL result summaries, and reproducible Docker jobs, reducing setup time for model comparisons by 60%.
+- Presented model error analyses that identified three recurring data-quality issues and improved annotation consistency across the research dataset.
+
+Harbor Systems, Remote
+Software Engineering Intern, Jun 2022 - Aug 2022
+- Shipped FastAPI endpoints for internal tooling and cut average processing latency by 18% across Python-based internal services.
+- Wrote Python test fixtures, deployment scripts, and monitoring checks that reduced release setup time by 40% and improved handoff reliability.

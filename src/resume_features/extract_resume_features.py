@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from pathlib import Path
 from typing import Dict, List, Tuple
@@ -9,7 +10,7 @@ from .schema import ResumeBullet, ResumeSection, ResumeFeatures
 
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-IN_PATH = REPO_ROOT / "data" / "resumes" / "resume_1.txt"
+DEFAULT_IN_PATH = REPO_ROOT / "data" / "resumes" / "jordan_lee_decent.txt"
 OUT_PATH = REPO_ROOT / "data" / "benchmarks" / "resume_features.json"
 
 VERSION = "0.1.0"
@@ -45,6 +46,14 @@ WORD_RE = re.compile(r"[A-Za-z0-9\+\#]+")
 
 def _read_text(path: Path) -> str:
     return path.read_text(encoding="utf-8", errors="ignore").strip()
+
+
+def _resolve_input_path() -> Path:
+    # Allow quick A/B testing of multiple sample resumes without editing code.
+    override = os.environ.get("RESUME_INPUT_PATH", "").strip()
+    if not override:
+        return DEFAULT_IN_PATH
+    return Path(override)
 
 
 def _normalize(text: str) -> List[str]:
@@ -183,10 +192,11 @@ def extract_bullets(sections: List[ResumeSection], job_terms: List[str]) -> None
 
 
 def main() -> None:
-    if not IN_PATH.exists():
-        raise FileNotFoundError(f"Missing resume text file: {IN_PATH}")
+    in_path = _resolve_input_path()
+    if not in_path.exists():
+        raise FileNotFoundError(f"Missing resume text file: {in_path}")
 
-    text = _read_text(IN_PATH)
+    text = _read_text(in_path)
     lines = _normalize(text)
     tokens = WORD_RE.findall(text)
 
@@ -213,6 +223,7 @@ def main() -> None:
     OUT_PATH.write_text(json.dumps(features.to_dict(), indent=2, ensure_ascii=False), encoding="utf-8")
 
     print(f"[OK] Wrote resume features: {OUT_PATH}")
+    print(f"     resume_input={in_path}")
     print(f"     sections={len(sections)} bullets={bullet_count} bullets_with_numbers={bullets_with_numbers} avg_bullet_words={avg_bullet_words:.1f}")
 
 

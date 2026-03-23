@@ -1,0 +1,48 @@
+Jordan Lee
+Seattle, WA
+jordan.lee@example.com
+GitHub: github.com/jordanlee-demo
+LinkedIn: linkedin.com/in/jordan-lee-demo
+
+SUMMARY
+Early-career engineer interested in machine learning, software, and data work. Looking for opportunities to grow and contribute across technical teams.
+
+EDUCATION
+University of Washington, Seattle, WA
+M.S. in Data Science, Jun 2025
+
+Oregon State University, Corvallis, OR
+B.S. in Computer Science, Jun 2023
+
+TECHNICAL SKILLS
+Programming: Python, SQL, TypeScript
+Machine Learning: PyTorch, TensorFlow, NLP
+Data: Pandas, NumPy
+Tools: Git, Docker, Linux
+
+PROJECTS
+Search Relevance Evaluation Toolkit
+- Worked on search experiments and model evaluation.
+- Helped improve a ranking workflow for internal testing.
+- Built reports for project results.
+
+Multimodal Inspection Prototype
+- Assisted with image classification research.
+- Worked with data pipelines and model outputs.
+
+EXPERIENCE
+Northshore Analytics, Seattle, WA
+Machine Learning Engineer Intern, Jun 2024 - Sep 2024
+- Worked on data pipelines for model training and reporting.
+- Helped with machine learning model development.
+- Collaborated with teams on analysis and recommendations.
+
+Cascade Vision Lab, Seattle, WA
+Research Assistant, Sep 2023 - May 2024
+- Assisted with deep learning experiments for image segmentation.
+- Helped with experiment tracking and model reviews.
+
+Harbor Systems, Remote
+Software Engineering Intern, Jun 2022 - Aug 2022
+- Worked on internal APIs and deployment support.
+- Contributed to test and release tasks.

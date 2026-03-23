@@ -76,8 +76,20 @@ Generated files are written locally to `data/benchmarks/`.
 - `scores.json` and `job_fit.json` for deterministic scoring outputs
 - `report.md` and `report.pdf` for the human-readable report
 
+## Compare Resume Variants
+
+To benchmark all sample resume variants and sort them by score:
+
+```powershell
+.venv\Scripts\python.exe scripts\run_resume_variants.py
+```
+
+This writes a ranked summary to `data/benchmarks/variant_summary.json` and
+`data/benchmarks/variant_summary.md`, and stores each run's artifacts under
+`data/benchmarks/runs/`.
+
 ## Public Repo Notes
 
-- `data/resumes/resume_1.txt` is a fake demo resume, not personal data.
+- `data/resumes/` contains fake demo resumes, not personal data.
 - Generated benchmark artifacts are intentionally gitignored.
 - This repo is meant to complement the full-stack v1.5 repo, not replace it.
