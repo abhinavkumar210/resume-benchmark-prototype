@@ -1,0 +1,48 @@
+Jordan Lee
+Seattle, WA
+jordan.lee@example.com
+GitHub: github.com/jordanlee-demo
+LinkedIn: linkedin.com/in/jordan-lee-demo
+
+SUMMARY
+ML engineer focused on deterministic evaluation, model development, and data pipeline design. Hands-on experience shipping Python and PyTorch workflows, building NLP and computer vision prototypes, and translating model experiments into measurable product improvements.
+
+EDUCATION
+University of Washington, Seattle, WA
+M.S. in Data Science, Jun 2025
+
+Oregon State University, Corvallis, OR
+B.S. in Computer Science, Jun 2023
+
+TECHNICAL SKILLS
+Programming: Python, SQL, TypeScript, Bash
+Machine Learning: PyTorch, TensorFlow, scikit-learn, NLP, CNNs, Transformers
+Data: Pandas, NumPy, data pipelines, feature engineering
+Tools: Docker, Git, Linux, FastAPI, AWS
+
+PROJECTS
+Search Relevance Evaluation Toolkit
+- Built a Python benchmarking workflow that scored 1200 search results against labeled relevance targets and reduced manual review time by 35%.
+- Fine-tuned a PyTorch ranking model and improved offline NDCG by 11% across three query cohorts.
+- Designed a report generator that surfaced weak signals, missing terms, and prioritized fixes for each experiment run.
+
+Multimodal Inspection Prototype
+- Developed a computer vision prototype that classified product defects from image batches and improved validation precision by 14%.
+- Implemented Docker-based inference jobs and data pipelines for repeatable batch scoring in staging environments.
+
+EXPERIENCE
+Northshore Analytics, Seattle, WA
+Machine Learning Engineer Intern, Jun 2024 - Sep 2024
+- Built Python data pipelines that processed 2.4M event records per week for model training and dashboard reporting.
+- Trained PyTorch classifiers for support-ticket routing and improved macro F1 from 0.71 to 0.82.
+- Partnered with product and analytics teams to translate NLP findings into backlog recommendations.
+
+Cascade Vision Lab, Seattle, WA
+Research Assistant, Sep 2023 - May 2024
+- Developed deep learning experiments for image segmentation using TensorFlow and raised IoU by 9% on a labeled benchmark.
+- Automated experiment tracking, SQL result summaries, and reproducible Docker jobs for weekly model reviews.
+
+Harbor Systems, Remote
+Software Engineering Intern, Jun 2022 - Aug 2022
+- Shipped FastAPI endpoints for internal tooling and cut average processing latency by 18%.
+- Wrote Python test fixtures and deployment scripts that reduced release setup time by 40%.

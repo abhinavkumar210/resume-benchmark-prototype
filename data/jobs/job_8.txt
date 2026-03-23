@@ -1,0 +1,43 @@
+
+AA Software & Networking, Inc.
+Internet & Software
+Junior AI Machine Learning Engineer
+Posted 1 week ago∙Apply by February 8, 2026 at 11:59 PM
+
+At a glance
+$40–50/hr
+Remote, onsite, or hybrid, based in New York, NY, Milton, VT, +17
+Employer is flexible for the right candidate
+Job
+Full-time
+US work authorization required
+Open to candidates with OPT/CPT
+Junior AI / Machine Learning Engineer (Entry-Level)
+
+We are hiring a Junior AI / ML Engineer to support the development of machine learning models and AI solutions. This role is ideal for recent graduates eager to gain hands-on experience in AI/ML.
+
+What You’ll Do:
+
+Assist in building, training, and evaluating ML models
+
+Work with data for preprocessing and feature engineering
+
+Support model testing and deployment
+
+Collaborate with data scientists and engineers
+
+What We’re Looking For:
+
+Basic understanding of Machine Learning concepts
+
+Knowledge of Python
+
+Familiarity with Pandas, NumPy, or Scikit-learn
+
+Strong interest in AI and problem-solving
+
+Nice to Have:
+
+Exposure to TensorFlow or PyTorch
+
+Academic or personal ML projects

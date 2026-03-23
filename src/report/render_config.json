@@ -1,0 +1,35 @@
+{
+  "schema_version": "6C.1",
+  "page": { "size": "LETTER", "margin_in": 0.75 },
+  "type": {
+    "body_font": "Helvetica",
+    "mono_font": "Courier",
+    "h1_size": 16,
+    "h2_size": 13,
+    "h3_size": 11,
+    "body_size": 10,
+    "small_size": 9,
+    "line_height": 1.25
+  },
+  "spacing": {
+    "base": 6,
+    "h1_before": 12,
+    "h1_after": 6,
+    "h2_before": 10,
+    "h2_after": 4,
+    "para_after": 4,
+    "list_indent": 18
+  },
+  "color": {
+    "text": "#111111",
+    "muted": "#555555",
+    "rule": "#DDDDDD",
+    "accent": "#1F4ACC"
+  },
+  "footer": {
+    "enabled": true,
+    "left": "ResumeBenchmark",
+    "right": "Report v{schema_version}",
+    "show_page_numbers": true
+  }
+}
