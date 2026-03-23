@@ -22,7 +22,8 @@ def _pct(x: float) -> str:
 
 
 def _top_bullets(bullet_issues: List[dict], k: int = 6) -> List[dict]:
-    # prioritize bullets with multiple flags
+    # Multiple flags usually mean a bullet is both weak on its own and weak for
+    # the current job set, so those are the best fixes to surface first.
     ranked = sorted(bullet_issues, key=lambda b: len(b.get("flags", [])), reverse=True)
     return ranked[:k]
 
@@ -46,6 +47,8 @@ def main() -> None:
     section_summaries = issues.get("section_summaries", [])
     bullet_issues = issues.get("bullet_issues", [])
 
+    # Build the markdown in display order so the PDF renderer can consume the
+    # same structure without another transformation layer.
     lines: List[str] = []
     lines.append("# Resume Benchmark Report\n")
     lines.append("## Summary\n")

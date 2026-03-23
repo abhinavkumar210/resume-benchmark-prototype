@@ -343,6 +343,8 @@ def _priority_buckets(freq: Dict[str, float]) -> Dict[str, List[str]]:
     Derive “critical/important/nice” based on how often a term appears across the job list.
     Thresholds are MVP defaults and can be tuned later.
     """
+    # These thresholds intentionally reward repeated demand across the job set
+    # instead of single-post noise.
     critical = sorted([t for t, f in freq.items() if f >= 0.60])   # 3/5 jobs
     important = sorted([t for t, f in freq.items() if 0.40 <= f < 0.60])  # 2/5 jobs
     nice = sorted([t for t, f in freq.items() if 0.20 <= f < 0.40])  # 1/5 jobs
@@ -419,7 +421,8 @@ def build_job_profile(job_texts: List[Tuple[str, str]], max_jobs: int = MAX_JOBS
     per_job_union_terms: List[Dict[str, int]] = []
     for j in per_job:
         union = {}
-        # Priority should be driven by real requirements & tech signals
+        # We only use signals that most directly reflect role requirements when
+        # deciding cross-job priority.
         for grp in (j.skill_terms, j.tool_terms, j.must_have_terms):
             union.update({k: 1 for k in grp.keys()})
         per_job_union_terms.append(union)

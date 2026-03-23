@@ -78,11 +78,12 @@ def satisfies_term(text: str, term: str) -> bool:
     low = text.lower()
     t = term.lower()
 
-    # aliases
+    # Tool aliases are the most exact signal, so check them first.
     if t in TERM_ALIASES:
         return any(a in low for a in TERM_ALIASES[t])
 
-    # concept mapping only for concept-like terms
+    # Concept families let the prototype give credit for evidence that is
+    # semantically close even when the exact phrase is absent.
     if t in BASE_CONCEPTS and (not looks_like_tool_term(t)):
         return any(ind in low for ind in BASE_CONCEPTS[t])
 

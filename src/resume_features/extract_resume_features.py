@@ -127,6 +127,8 @@ def extract_sections(lines: List[str]) -> List[ResumeSection]:
     def flush():
         nonlocal current_name, current_lines
         if current_lines:
+            # Keep the raw lines so later stages can decide how strict they want
+            # to be about bullets vs. plain text.
             sections.append(ResumeSection(name=current_name, lines=current_lines, bullets=[]))
         current_lines = []
 
@@ -150,18 +152,15 @@ def extract_bullets(sections: List[ResumeSection], job_terms: List[str]) -> None
             if _is_bullet(ln):
                 txt = _strip_bullet(ln)
             else:
-                # treat non-bullet lines as “sentences” only in summary/unknown sections
-                # Unknown section is usually header/contact lines and should not become bullets.
-                # if sec.name not in {"summary", "objective"}:
-                #     continue
-                # txt = ln.strip()
-                
+                # This prototype scores resume bullets, so we skip plain text
+                # lines instead of inventing bullet structure.
                 continue
 
             wc = _word_count(txt)
             nums = _extract_numbers(txt)
 
-            # matched terms will be filled later (for now we just know if any match exists)
+            # Matching here is intentionally lightweight; the scoring stage does
+            # the more careful concept-aware checks.
             low = txt.lower()
             matched = [t for t in job_terms if t in low][:20]
 

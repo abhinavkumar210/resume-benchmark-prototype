@@ -20,7 +20,9 @@ class JobDocFeatures:
     action_verbs: Dict[str, int]         # e.g. {"build": 2, "design": 1}
     responsibility_phrases: Dict[str, int]  # short noun-phrases / ngrams
 
-    auto_terms: Dict[str, int]  # <-- add this
+    # Lightweight n-gram mining keeps the prototype useful even when a term is
+    # not explicitly listed in our seed skill/tool dictionaries.
+    auto_terms: Dict[str, int]
 
     # “requirements” style signals
     must_have_terms: Dict[str, int]      # terms found near "required/must"

@@ -64,7 +64,8 @@ def _subscore_alignment(bullets: List[str], critical: List[str], important: List
     crit_cov = _presence_rate(bullets, critical)
     imp_cov = _presence_rate(bullets, important)
 
-    # weights: critical 70%, important 30%
+    # Alignment is the headline score, so repeated cross-job requirements carry
+    # most of the weight.
     score = 100.0 * (0.7 * crit_cov + 0.3 * imp_cov)
     return _clamp(score)
 
@@ -142,7 +143,8 @@ def _subscore_consistency(resume_features: dict, critical: List[str], important:
     def bullet_count_for_term(term: str) -> int:
         return sum(1 for bt in bullets if satisfies_term(bt, term))
 
-    # For each critical term, check if it appears in >=2 bullets
+    # Repeated evidence across bullets is a simple proxy for "this skill is
+    # actually demonstrated," not just mentioned once.
     if critical:
         multi = sum(1 for t in critical if bullet_count_for_term(t) >= 2)
         crit_multi_rate = multi / len(critical)
@@ -192,8 +194,8 @@ def main() -> None:
     }
     overall = _overall_score(subscores)
 
-    # Build a basic per-job ranking from Step 2 per_job features
-    # (This is "best targets now" based on term overlap with each job).
+    # The per-job fit view gives a practical "best targets right now" ranking
+    # without changing the deterministic benchmark score itself.
     per_job = job_profile.get("per_job", []) or []
     job_fit = []
     resume_blob = "\n".join(bullet_texts).lower()
